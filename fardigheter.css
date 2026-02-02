@@ -1,0 +1,109 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+
+nav {
+    width: 200px;
+    background-color: #58b972;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+}
+
+.logo {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background-color: white(0,188, 212, 0.2);
+    color: rgb(0, 0, 0);
+    transform: translateY(-3px) scale(1.05);
+    text-decoration: underline;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    background-color: #58b972;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+}
+
+
+main {
+    padding: 40px;
+}
+
+
+.skills-layout {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+
+.skills-table table {
+    border-collapse: collapse;
+    background-color: #e0e0e0;
+    min-width: 300px;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #555;
+    padding: 15px 25px;
+    text-align: center;
+}
+
+.skills-table th {
+    font-size: 22px;
+}
+
+
+.skills-info {
+    background-color: #e0e0e0;
+    padding: 25px;
+    width: 350px;
+}
+
+.skills-info h2 {
+    margin-top: 0;
+}
+
+.skills-info hr {
+    margin: 20px 0;
+}
+
+
+p {
+    font-size: 17px;
+    line-height: 1.5;
+}
